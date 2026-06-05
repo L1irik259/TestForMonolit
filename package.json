@@ -1,0 +1,36 @@
+{
+  "name": "testformonolitcompany",
+  "version": "1.0.0",
+  "description": "Консольное приложение для формирования заявки на строительные материалы",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "ts-node src/main.ts",
+    "build": "tsc",
+    "seed": "ts-node prisma/seed.ts",
+    "format": "prettier --write \"src/**/*.ts\" \"prisma/**/*.ts\"",
+    "lint": "eslint \"{src,prisma}/**/*.ts\" --fix"
+  },
+  "prisma": {
+    "seed": "ts-node prisma/seed.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.0.0",
+    "dotenv": "^16.4.0",
+    "uuid": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/uuid": "^10.0.0",
+    "prisma": "^6.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.7.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.4.0",
+    "@eslint/js": "^9.0.0",
+    "typescript-eslint": "^8.0.0",
+    "globals": "^17.0.0",
+    "eslint-plugin-prettier": "^5.0.0",
+    "eslint-config-prettier": "^10.0.0"
+  }
+}
